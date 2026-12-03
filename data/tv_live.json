@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T15:21:23+00:00",
+    "generated_at": "2026-12-03T20:00:30+00:00",
     "source": "https://bang-dream.com",
     "search_url": "https://bang-dream.com/news/?s=%E3%83%90%E3%83%B3%E3%83%89%E3%83%AA%EF%BC%81TV+LIVE",
     "series": "BanG Dream! TV LIVE 2020–",
     "timezone": "Asia/Tokyo",
-    "latest_episode": 343,
-    "episode_count": 343,
-    "appearance_count": 1198,
+    "latest_episode": 344,
+    "episode_count": 344,
+    "appearance_count": 1200,
     "people_count": 65
   },
   "episodes": [
@@ -3439,6 +3439,16 @@
       "announcement_url": "https://bang-dream.com/news/2473/",
       "youtube_url": "https://youtube.com/live/_5StogMICsQ",
       "image_url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/11/26151445/82be2a0f-fd3b6f5b-0edef247-6fac4d8d.png",
+      "correction_note": null
+    },
+    {
+      "episode": 344,
+      "title": "「バンドリ!TV LIVE 2026」第344回放送のお知らせ",
+      "broadcast_at": "2026-12-10T22:00:00+09:00",
+      "news_date": "2026-12-03",
+      "announcement_url": "https://bang-dream.com/news/2476/",
+      "youtube_url": "https://youtube.com/live/aiQrEDQJQy4",
+      "image_url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/03203936/8c91973a-d9260e12-a75b12e0-d6ec08f6.png",
       "correction_note": null
     }
   ],
@@ -20214,6 +20224,34 @@
       "announcement_url": "https://bang-dream.com/news/2473/",
       "id": "appearance_a308fda2b1f5",
       "person_id": "person_4b4abd5afd66"
+    },
+    {
+      "name": "渡瀬結月",
+      "display_name": "渡瀬結月",
+      "role": "モーティス/若葉睦",
+      "description": null,
+      "appearance_type": "regular",
+      "status": "appeared",
+      "raw_listed_text": "渡瀬結月(モーティス / 若葉 睦 役)",
+      "episode": 344,
+      "broadcast_at": "2026-12-10T22:00:00+09:00",
+      "announcement_url": "https://bang-dream.com/news/2476/",
+      "id": "appearance_129a31054c3f",
+      "person_id": "person_ae22765bab10"
+    },
+    {
+      "name": "涼泉桜花",
+      "display_name": "涼泉桜花",
+      "role": "馬橋心玖",
+      "description": null,
+      "appearance_type": "regular",
+      "status": "appeared",
+      "raw_listed_text": "涼泉桜花(馬橋心玖 役)",
+      "episode": 344,
+      "broadcast_at": "2026-12-10T22:00:00+09:00",
+      "announcement_url": "https://bang-dream.com/news/2476/",
+      "id": "appearance_4fd01d62fbe7",
+      "person_id": "person_8d551163857d"
     }
   ],
   "people": [
