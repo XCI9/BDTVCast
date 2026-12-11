@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T07:58:30+00:00",
+    "generated_at": "2026-12-11T09:30:26+00:00",
     "source": "https://bang-dream.com",
     "search_url": "https://bang-dream.com/news/?s=%E3%83%90%E3%83%B3%E3%83%89%E3%83%AA%EF%BC%81TV+LIVE",
     "series": "BanG Dream! TV LIVE 2020–",
     "timezone": "Asia/Tokyo",
-    "latest_episode": 344,
-    "episode_count": 344,
-    "appearance_count": 1201,
+    "latest_episode": 345,
+    "episode_count": 345,
+    "appearance_count": 1204,
     "people_count": 66
   },
   "episodes": [
@@ -3449,6 +3449,16 @@
       "announcement_url": "https://bang-dream.com/news/2476/",
       "youtube_url": "https://youtube.com/live/aiQrEDQJQy4",
       "image_url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/09164208/53d8f4ba-be35d1da-87f7be5b-787eb263.png",
+      "correction_note": null
+    },
+    {
+      "episode": 345,
+      "title": "「バンドリ!TV LIVE 2026」第345回放送のお知らせ",
+      "broadcast_at": "2026-12-17T22:00:00+09:00",
+      "news_date": "2026-12-10",
+      "announcement_url": "https://bang-dream.com/news/2481/",
+      "youtube_url": "https://youtube.com/live/Id8TvjAxKRo",
+      "image_url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/10220224/ab91a696-fbcf02be-a7e884bb-9292ec17.png",
       "correction_note": null
     }
   ],
@@ -20266,6 +20276,48 @@
       "announcement_url": "https://bang-dream.com/news/2476/",
       "id": "appearance_c34ed4ce3650",
       "person_id": "person_833eae32f188"
+    },
+    {
+      "name": "吉田有里",
+      "display_name": "吉田有里",
+      "role": "北沢はぐみ",
+      "description": null,
+      "appearance_type": "regular",
+      "status": "appeared",
+      "raw_listed_text": "吉田有里(北沢はぐみ 役)",
+      "episode": 345,
+      "broadcast_at": "2026-12-17T22:00:00+09:00",
+      "announcement_url": "https://bang-dream.com/news/2481/",
+      "id": "appearance_0c09c8bafcdd",
+      "person_id": "person_3569e38ed9f6"
+    },
+    {
+      "name": "豊田萌絵",
+      "display_name": "豊田萌絵",
+      "role": "松原花音",
+      "description": null,
+      "appearance_type": "regular",
+      "status": "appeared",
+      "raw_listed_text": "豊田萌絵(松原花音 役)",
+      "episode": 345,
+      "broadcast_at": "2026-12-17T22:00:00+09:00",
+      "announcement_url": "https://bang-dream.com/news/2481/",
+      "id": "appearance_61614d5071f4",
+      "person_id": "person_b6e1adfc6314"
+    },
+    {
+      "name": "立石凛",
+      "display_name": "立石凛",
+      "role": "千早愛音",
+      "description": null,
+      "appearance_type": "regular",
+      "status": "appeared",
+      "raw_listed_text": "立石凛(千早愛音 役)",
+      "episode": 345,
+      "broadcast_at": "2026-12-17T22:00:00+09:00",
+      "announcement_url": "https://bang-dream.com/news/2481/",
+      "id": "appearance_3af7ddaff6c8",
+      "person_id": "person_b0f467ddcc08"
     }
   ],
   "people": [
