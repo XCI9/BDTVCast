@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T00:40:14+00:00",
+    "generated_at": "2026-12-17T22:37:09+00:00",
     "source": "https://bang-dream.com",
     "search_url": "https://bang-dream.com/news/?s=%E3%83%90%E3%83%B3%E3%83%89%E3%83%AA%EF%BC%81TV+LIVE",
     "series": "BanG Dream! TV LIVE 2020–",
     "timezone": "Asia/Tokyo",
-    "latest_episode": 345,
-    "episode_count": 345,
-    "appearance_count": 1204,
+    "latest_episode": 346,
+    "episode_count": 346,
+    "appearance_count": 1206,
     "people_count": 66
   },
   "episodes": [
@@ -3459,6 +3459,16 @@
       "announcement_url": "https://bang-dream.com/news/2481/",
       "youtube_url": "https://youtube.com/live/Id8TvjAxKRo",
       "image_url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/10220224/ab91a696-fbcf02be-a7e884bb-9292ec17.png",
+      "correction_note": null
+    },
+    {
+      "episode": 346,
+      "title": "「バンドリ!TV LIVE 2026」第346回放送のお知らせ",
+      "broadcast_at": "2026-12-24T22:00:00+09:00",
+      "news_date": "2026-12-17",
+      "announcement_url": "https://bang-dream.com/news/2487/",
+      "youtube_url": "https://youtube.com/live/4yEmSgVLNyA",
+      "image_url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/15185103/50d3a122-ae94f33d-c1d6057d-d881a501.png",
       "correction_note": null
     }
   ],
@@ -20318,6 +20328,34 @@
       "announcement_url": "https://bang-dream.com/news/2481/",
       "id": "appearance_3af7ddaff6c8",
       "person_id": "person_b0f467ddcc08"
+    },
+    {
+      "name": "大塚紗英",
+      "display_name": "大塚紗英",
+      "role": "花園たえ",
+      "description": null,
+      "appearance_type": "regular",
+      "status": "appeared",
+      "raw_listed_text": "大塚紗英(花園たえ 役)",
+      "episode": 346,
+      "broadcast_at": "2026-12-24T22:00:00+09:00",
+      "announcement_url": "https://bang-dream.com/news/2487/",
+      "id": "appearance_2a3cfa734cdf",
+      "person_id": "person_b202593414b4"
+    },
+    {
+      "name": "秦佐和子",
+      "display_name": "秦佐和子",
+      "role": "若宮イヴ",
+      "description": null,
+      "appearance_type": "regular",
+      "status": "appeared",
+      "raw_listed_text": "秦佐和子(若宮イヴ 役)",
+      "episode": 346,
+      "broadcast_at": "2026-12-24T22:00:00+09:00",
+      "announcement_url": "https://bang-dream.com/news/2487/",
+      "id": "appearance_05b5c0daf6d8",
+      "person_id": "person_41db948358ba"
     }
   ],
   "people": [
